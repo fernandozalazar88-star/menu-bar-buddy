@@ -1,0 +1,5 @@
+# Build output (regenerated with ./build-app.sh)
+dist/
+*.zip
+
+.DS_Store
